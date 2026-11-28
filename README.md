@@ -36,3 +36,6 @@ uv run extract.py "Junior QA Engineer required. Fresh graduates are welcome. Ski
 uv run extract.py "" 2> samples/edge_case_empty.txt
 
 uv run extract.py "Hello xyz 123 random text" 1> samples/edge_case_junk.json
+
+## loom video link
+https://www.loom.com/share/d641c70ca74447c0ab4242a42de2bdbd
