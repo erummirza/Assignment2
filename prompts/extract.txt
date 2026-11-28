@@ -1,0 +1,31 @@
+Extract job information from the supplied job description.
+
+Return valid JSON only with these five fields:
+job_title, experience, skills, work_type, salary.
+
+Instructions:
+
+1. Extract information accurately from the job description.
+2. Do not invent or assume information that is not provided.
+3. If job_title, experience, work_type, or salary is missing, return null.
+4. If no skills are mentioned, return an empty array [].
+5. Return skills as an array of strings.
+6. Return experience as a string, for example:
+   "5 years", "2 years", or "Fresh graduate".
+7. If experience is not mentioned, return null.
+8. Identify the work arrangement only when stated:
+   "Remote", "On-site", or "Hybrid".
+9. Preserve salary details and currency as written in the job description.
+10. Include all five fields in every response.
+11. Do not add extra fields.
+12. Return JSON only. Do not include Markdown code fences, explanations, or comments.
+
+Example output:
+
+{
+  "job_title": "Senior .NET Developer",
+  "experience": "5 years",
+  "skills": ["C#", "ASP.NET Core", "SQL Server"],
+  "work_type": "Remote",
+  "salary": "PKR 250,000 per month"
+}
